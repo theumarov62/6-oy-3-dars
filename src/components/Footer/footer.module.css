@@ -1,0 +1,40 @@
+footer {
+  background-color: #232127;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+#container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ul {
+  gap: 20px;
+}
+.links {
+  list-style: none;
+}
+
+.socialsTitle {
+  list-style: none;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: -0.25px;
+  color: #ffffff;
+}
+
+.link {
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: -0.23px;
+  color: #bfbfbf;
+  text-decoration: none;
+}
