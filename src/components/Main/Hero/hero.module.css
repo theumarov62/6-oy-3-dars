@@ -1,0 +1,160 @@
+:root {
+  --text-color-black: #34313d;
+  --text-color-gray: #9e9aa8;
+  --background-color-blue: #2bd0d0;
+  --text-color-blue: #2bd0d0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.section {
+  padding-left: 125px;
+  display: none;
+  background-color: #fff !important;
+}
+#container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+}
+.title {
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 90px;
+  letter-spacing: -2px;
+  color: var(--text-color-black);
+}
+
+.desc {
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 36px;
+  letter-spacing: 0.15px;
+  color: var(--text-color-gray);
+}
+
+.btn {
+  width: 197px;
+  height: 56px;
+  background-color: var(--background-color-blue);
+  border: 2px solid transparent;
+  border-radius: 28px;
+  font-weight: 700;
+  font-size: 20px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.btn:hover {
+  background-color: white;
+  border-color: var(--background-color-blue);
+  color: var(--text-color-gray);
+}
+
+/* Hero Right */
+.img {
+  width: 100%;
+}
+@media (max-width: 1385px) {
+  section {
+    padding: 0;
+  }
+  #container {
+    flex-direction: column-reverse;
+  }
+
+  .img {
+    width: 50vw;
+  }
+
+  .left {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .info {
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .title {
+    font-size: 70px;
+  }
+}
+
+@media (max-width: 950px) {
+  .title {
+    font-size: 60px;
+  }
+
+  .desc {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 801px) {
+  .title {
+    font-size: 50px;
+  }
+
+  .desc {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 660px) {
+  .title {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 540px) {
+  .img {
+    width: 80vw;
+  }
+}
+@media (max-width: 520px) {
+  .left {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  .title {
+    font-size: 30px;
+  }
+
+  .desc {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 401px) {
+  .title {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 376px) {
+  .img {
+    position: relative;
+    right: -33px;
+  }
+}
